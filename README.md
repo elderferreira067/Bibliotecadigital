@@ -167,17 +167,14 @@ Isso acontece porque as microtasks são processadas antes das macrotasks após a
 
 Capturas de tela
 
-1. Interface em computador
+Versão Desktop
+![Versão Desktop](./screenshots/desktop.png)
 
-Adicionar aqui uma captura de tela da página inicial do Nexo Biblioteca em um computador.
+Versão Mobile
+![Versão Mobile](./screenshots/mobile.png)
 
-2. Interface em dispositivo móvel
-
-Adicionar aqui uma captura de tela demonstrando a responsividade em um dispositivo móvel.
-
-3. Tema escuro
-
-Adicionar aqui uma captura de tela da aplicação utilizando o tema escuro.
+ Modo Escuro
+![Modo Escuro](./screenshots/dark-mode.png)
 
 Histórico de desenvolvimento
 
