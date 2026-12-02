@@ -33,9 +33,8 @@ Tecnologias utilizadas
 
 Como executar o projeto
 
-1. Clonar o repositório
-
-git clone URL_DO_REPOSITORIO
+1. git clone https://github.com/elderferreira067/Bibliotecadigital.git
+cd Bibliotecadigital
 
 2. Entrar na pasta do projeto
 
